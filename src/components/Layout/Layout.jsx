@@ -1,16 +1,18 @@
 import React from 'react'
-import Header from '../Header'
-import Footer from '../Footer'
+import Header from '../Header/Header'
+import Footer from '../Footer/Footer'
 import { Outlet } from 'react-router-dom'
 
 function Layout() {
-  return (
-    <div>
-        <Header />
-        <Outlet />
-        <Footer />
-    </div>
-  )
+	return (
+		<>
+			<Header />
+				<main id='main'>
+						<Outlet />
+				</main>
+			<Footer />
+		</>
+	)
 }
 
 export default Layout
