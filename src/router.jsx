@@ -1,4 +1,4 @@
-import { createBrowserRouter, Outlet } from "react-router-dom";
+import { createBrowserRouter, Outlet } from "react-router";
 import Home from "./pages/Home";
 import NotFound from "./pages/NotFound";
 import Layout from "./components/layout/layout";
