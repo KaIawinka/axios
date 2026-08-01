@@ -3,6 +3,7 @@ import Home from "./pages/Home";
 import NotFound from "./pages/NotFound";
 import Layout from "./components/layout/layout";
 import About from "./pages/About";
+import Categories from "./pages/Categories";
 
 const myRouter = createBrowserRouter([
 	{
@@ -16,6 +17,10 @@ const myRouter = createBrowserRouter([
 			{
 				path: "/About",
 				element: <About />
+			},
+			{
+				path: "/Categories",
+				element: <Categories />
 			},
 			{
 				path: "*",

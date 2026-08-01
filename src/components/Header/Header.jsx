@@ -1,12 +1,19 @@
 import React from 'react'
-import { Link } from 'react-router'
+import { NavLink } from 'react-router'
 import './Header.css'
 
 function Header() {
 	return (
 		<header>
-			<Link to="/">Home</Link>
-			<Link to="/About">About</Link>
+			<NavLink to="/" className={({ isActive }) => (isActive ? 'active' : '')}>
+				Home
+			</NavLink>
+			<NavLink to="/About" className={({ isActive }) => (isActive ? 'active' : '')}>
+				About
+			</NavLink>
+			<NavLink to="/Categories" className={({ isActive }) => (isActive ? 'active' : '')}>
+				Categories
+			</NavLink>
 		</header>
 	)
 }
