@@ -14,6 +14,9 @@ function Header() {
 			<NavLink to="/Categories" className={({ isActive }) => (isActive ? 'active' : '')}>
 				Categories
 			</NavLink>
+			<NavLink to="/Products" className={({ isActive }) => (isActive ? 'active' : '')}>
+				Products
+			</NavLink>
 		</header>
 	)
 }
